@@ -636,6 +636,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3884-first-matching-character-from-both-ends](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/3884-first-matching-character-from-both-ends) |
 | [3931-check-adjacent-digit-differences](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/3931-check-adjacent-digit-differences) |
+| [3983-subsequence-after-one-replacement](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/3983-subsequence-after-one-replacement) |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/4021-minimum-operations-to-make-a-rotated-palindrome-i) |
 ## Stack
 |  |
@@ -725,6 +726,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/3884-first-matching-character-from-both-ends) |
 | [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
+| [3983-subsequence-after-one-replacement](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/3983-subsequence-after-one-replacement) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Math
 |  |
