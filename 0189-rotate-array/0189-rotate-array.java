@@ -3,18 +3,21 @@ class Solution {
         int n = nums.length;
         int[] temp = new int[n];
         k = k % n;
-        int p = 0;
+        
+        reverse(0, n - 1, nums);
+        reverse(0, k - 1, nums);
+        reverse(k, n - 1, nums);
 
-        for(int i = n - k; i < n; i++){
-            temp[p++] = nums[i];
-        }
+    }
 
-        for(int i = 0; i < n - k; i++){
-            temp[p++] = nums[i];
-        }
+    private void reverse(int start, int end, int[] nums){
 
-        for(int i = 0; i < n; i++){
-            nums[i] = temp[i];
+        while(start <= end){
+            int temp = nums[start];
+            nums[start] = nums[end];
+            nums[end] = temp;
+            start++;
+            end--;
         }
 
     }
