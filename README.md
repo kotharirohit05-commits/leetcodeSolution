@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0169-majority-element](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0204-count-primes) |
@@ -700,6 +701,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0165-compare-version-numbers) |
+| [0189-rotate-array](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0287-find-the-duplicate-number) |
 | [0295-find-median-from-data-stream](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0295-find-median-from-data-stream) |
@@ -749,6 +751,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0166-fraction-to-recurring-decimal](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0166-fraction-to-recurring-decimal) |
 | [0168-excel-sheet-column-title](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0171-excel-sheet-column-number) |
+| [0189-rotate-array](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0204-count-primes) |
 | [0279-perfect-squares](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0279-perfect-squares) |
 | [0367-valid-perfect-square](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0367-valid-perfect-square) |
