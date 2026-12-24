@@ -762,6 +762,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0204-count-primes) |
 | [0279-perfect-squares](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0367-valid-perfect-square) |
 | [0415-add-strings](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0441-arranging-coins) |
@@ -1506,6 +1507,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0319-bulb-switcher) |
 | [1086-divisor-game](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/1086-divisor-game) |
 ## Game Theory
 |  |
