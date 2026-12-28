@@ -754,6 +754,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0002-add-two-numbers) |
+| [0007-reverse-integer](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0048-rotate-image) |
