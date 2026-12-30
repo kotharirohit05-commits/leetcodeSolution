@@ -33,35 +33,36 @@ class Solution {
         }
 
         Queue<Tuple> q = new LinkedList<>();
-        q.add(new Tuple(0,src,0));
-        int[] dist = new int[n];
-        Arrays.fill(dist, Integer.MAX_VALUE);
-        dist[src] = 0;
+        q.add(new Tuple(0, src, 0));
+        int[] ans = new int[n];
+        Arrays.fill(ans, Integer.MAX_VALUE);
+        ans[src] = 0;
 
         while(!q.isEmpty()){
-
-            Tuple curr = q.remove();
-            int stops = curr.first;
-            int node = curr.second;
-            int weight = curr.third;
+            
+            int stops = q.peek().first;
+            int station = q.peek().second;
+            int cost = q.peek().third;
+            q.remove();
             if(stops > k) continue;
 
-            for(Pair iter : adj.get(node)){
-                int nn = iter.first;
-                int nw = iter.second;
+            for(Pair iter : adj.get(station)){
+                
+                int newstop = iter.first;
+                int newcost = iter.second;
 
-                if(weight + nw < dist[nn] && stops <= k){
-                    dist[nn] = weight + nw;
-                    q.add(new Tuple(stops + 1, nn,weight + nw));
+                if(cost + newcost < ans[newstop] && stops <= k){
+                ans[newstop] = cost + newcost;
+                q.add(new Tuple(stops + 1, newstop , newcost + cost));
                 }
+                
             }
 
         }
+       
+        if(ans[dst] == Integer.MAX_VALUE) return -1;
 
-        if(dist[dst] == Integer.MAX_VALUE){
-            return -1;
-        }
-        return dist[dst];
+       return ans[dst];
         
     }
 }
