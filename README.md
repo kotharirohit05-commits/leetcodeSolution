@@ -1824,6 +1824,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0455-assign-cookies) |
 ## Knapsack Problem
 |  |
@@ -1946,4 +1947,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/kotharirohit05-commits/leetcodeSolution/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
